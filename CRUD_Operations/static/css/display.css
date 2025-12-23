@@ -1,0 +1,12 @@
+.table{
+    border: 2px solid rgb(20, 18, 18);
+}
+td{
+    border: 2px solid rgb(20, 18, 18);
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
